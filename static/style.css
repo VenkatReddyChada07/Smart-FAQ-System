@@ -1,0 +1,95 @@
+body{
+    margin:0;
+    font-family:Segoe UI;
+    background:#0b1220;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.app{
+    width:100%;
+    max-width:900px;
+}
+
+.container{
+    background:#111827;
+    border-radius:18px;
+    display:flex;
+    flex-direction:column;
+    height:90vh;
+    overflow:hidden;
+    box-shadow:0 0 30px rgba(0,0,0,0.5);
+}
+
+.header{
+    background:#2563eb;
+    padding:18px;
+    text-align:center;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.sub-header{
+    text-align:center;
+    padding:8px;
+    font-size:13px;
+    color:#cbd5e1;
+    background:#0f172a;
+}
+
+#chat-box{
+    flex:1;
+    padding:20px;
+    overflow-y:auto;
+}
+
+.user-message,
+.bot-message{
+    padding:12px;
+    margin:10px 0;
+    border-radius:12px;
+    max-width:75%;
+    word-wrap:break-word;
+}
+
+.user-message{
+    background:#2563eb;
+    margin-left:auto;
+}
+
+.bot-message{
+    background:#1f2937;
+}
+
+.input-area{
+    display:flex;
+    padding:15px;
+    background:#0b1220;
+}
+
+input{
+    flex:1;
+    padding:12px;
+    border:none;
+    outline:none;
+    border-radius:8px;
+    background:#1f2937;
+    color:white;
+}
+
+button{
+    margin-left:10px;
+    padding:12px 18px;
+    border:none;
+    border-radius:8px;
+    background:#2563eb;
+    color:white;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1d4ed8;
+}

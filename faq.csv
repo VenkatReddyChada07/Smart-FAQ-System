@@ -1,0 +1,29 @@
+
+question,answer,category
+What is Git?,"Git is a distributed version control system used to track changes in source code during software development.",Git Basics
+What is GitHub?,"GitHub is a cloud-based platform used to host Git repositories and collaborate with developers.",GitHub
+What is a repository in Git?,"A repository is a storage space that contains your project files and complete version history.",Git Basics
+What is a commit in Git?,"A commit is a snapshot of changes saved in the Git history of a project.",Git Basics
+What is branching in Git?,"Branching allows developers to work on different features separately without affecting the main codebase.",Git Basics
+What is merging in Git?,"Merging combines changes from different branches into a single branch.",Git Basics
+What is Python?,"Python is a high-level programming language used for web development, AI, automation, and data science.",Programming
+What is Flask?,"Flask is a lightweight Python web framework used to build web applications quickly and simply.",Web Development
+What is Django?,"Django is a powerful Python web framework that follows MVC architecture and includes built-in tools.",Web Development
+What is Machine Learning?,"Machine Learning is a branch of AI that enables systems to learn patterns from data and make predictions.",AI
+What is Artificial Intelligence?,"Artificial Intelligence is the simulation of human intelligence in machines that can think and learn.",AI
+What is Data Science?,"Data Science is the process of extracting insights from structured and unstructured data using statistics and programming.",Data Science
+What is an API?,"An API is a system that allows different software applications to communicate with each other.",Software Engineering
+What is REST API?,"REST API is a web service architecture that uses HTTP methods like GET, POST, PUT, and DELETE.",Web Development
+What is TF-IDF?,"TF-IDF is a technique used in natural language processing to measure the importance of words in a document.",AI
+What is cosine similarity?,"Cosine similarity measures how similar two text vectors are based on their angle in vector space.",AI
+What is debugging?,"Debugging is the process of identifying and fixing errors in software code.",Programming
+What is a variable in Python?,"A variable is a container used to store data values in a program.",Programming
+What is a function in Python?,"A function is a reusable block of code that performs a specific task.",Programming
+What is NumPy?,"NumPy is a Python library used for numerical computing and handling arrays efficiently.",Data Science
+What is pandas?,"Pandas is a Python library used for data manipulation and analysis.",Data Science
+What is scikit-learn?,"Scikit-learn is a Python library used for machine learning algorithms and data modeling.",AI
+What is front-end development?,"Front-end development involves building the user interface of a website or application.",Web Development
+What is back-end development?,"Back-end development handles server-side logic, databases, and APIs.",Web Development
+What is full stack development?,"Full stack development includes both front-end and back-end development.",Web Development
+What is cloud computing?,"Cloud computing is the delivery of computing services like storage and servers over the internet.",Technology
+What is version control?,"Version control is a system that tracks changes to files over time.",Software Engineering

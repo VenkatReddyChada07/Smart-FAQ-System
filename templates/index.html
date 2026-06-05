@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart FAQ AI Assistant</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="app">
+
+    <div class="container">
+
+        <div class="header">
+            🤖 Smart FAQ AI Assistant
+        </div>
+
+        <div class="sub-header">
+            TF-IDF Powered Knowledge Chatbot
+        </div>
+
+        <div id="chat-box">
+
+            <div class="bot-message">
+                👋 Hello! Ask me anything about Git, Python, AI, or Programming.
+            </div>
+
+        </div>
+
+        <div class="input-area">
+
+            <input type="text" id="user-input" placeholder="Ask your question...">
+
+            <button onclick="sendMessage()">Send</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
